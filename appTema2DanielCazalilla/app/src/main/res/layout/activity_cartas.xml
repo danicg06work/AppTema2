@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CartasActivity"
+
+    >
+
+    <Button
+        android:id="@+id/buttonRevelar"
+        android:layout_width="236dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="508dp"
+        android:backgroundTint="@color/orange"
+        android:text="Revelar cartas"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageCarta1"
+        android:layout_width="120dp"
+        android:layout_height="180dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginBottom="92dp"
+        android:src="@drawable/carta1"
+        app:layout_constraintBottom_toTopOf="@+id/buttonRevelar"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageCarta2"
+        android:layout_width="120dp"
+        android:layout_height="180dp"
+        android:src="@drawable/carta1"
+
+        app:layout_constraintBottom_toBottomOf="@+id/imageCarta1"
+        app:layout_constraintStart_toEndOf="@+id/imageCarta1" />
+
+    <ImageView
+        android:id="@+id/imageCarta3"
+        android:layout_width="120dp"
+        android:layout_height="180dp"
+        android:src="@drawable/carta1"
+
+        app:layout_constraintBottom_toBottomOf="@+id/imageCarta2"
+        app:layout_constraintStart_toEndOf="@+id/imageCarta2" />
+
+    <TextView
+        android:id="@+id/txtMensaje"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="64dp"
+        android:layout_marginBottom="28dp"
+        android:text="Pulsa Revelar cartas para ver tu destino"
+        android:textAlignment="center"
+
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonRevelar"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

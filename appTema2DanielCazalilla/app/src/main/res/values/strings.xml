@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">AppTema2DanielCazalilla</string>
+    <string name="chiste">   Esto era uno, que era tan tonto, tan tonto, tan tonto, que echó una carrera
+    el sólo y quedó segundo</string>
+    <string name="describe">Chicos de PMDM del Virgen del Carmen, soy Santi. Este ejemplo, te muestra un botón donde escuchar un chiste</string>
+
+    <string-array name="opciones_spinner">
+        <item>Administrador</item>
+        <item>Usuario</item>
+        <item>Empleado</item>
+    </string-array>
+
+    <string-array name="chistes">
+        <item>Esto era uno, que era tan tonto, tan tonto, tan tonto, que echó una carrera él solo y quedó segundo.</item>
+        <item>—Oye, ¿cuál es tu plato favorito? —El hondo.</item>
+        <item>¿Cómo organizan los gatos su fiesta? ¡Miau-sica y baile!</item>
+        <item>—Mamá, en el colegio me llaman distraído. —Niño, tú vives en la casa de enfrente.</item>
+        <item>¿Por qué los pájaros no usan Facebook? Porque ya tienen Twitter.</item>
+        <item>¿Qué le dice un jardinero a otro? ¡Disfruta mientras puedas, que la primavera se va volando!</item>
+        <item>—Doctor, tengo todo el cuerpo cubierto de pelo. —Pues usted es un “peluche humano”.</item>
+        <item>—Papá, ¿los vampiros existen? —No hijo, son cosas de película… ¡a menos que tengas colmillos!</item>
+        <item>¿Cuál es el animal más antiguo? La cebra, porque está en blanco y negro.</item>
+        <item>—¿Cómo se despiden los químicos? —Ácido un placer.</item>
+    </string-array>
+
+</resources>
+

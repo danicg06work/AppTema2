@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/numero"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/orange"
+        android:gravity="bottom|center"
+        android:text="Número"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/mostrarnumero"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:layout_marginTop="80dp"
+        android:background="@color/orange"
+        android:gravity="center"
+        android:text="TextView"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/numero"
+        app:srcCompat="@drawable/mclaren" />
+
+    <ImageButton
+        android:id="@+id/llamar"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginEnd="30dp"
+        android:backgroundTint="@color/orange"
+        app:layout_constraintEnd_toStartOf="@+id/gps"
+
+        app:layout_constraintTop_toTopOf="@+id/gps"
+        app:srcCompat="@drawable/call" />
+
+    <ImageButton
+        android:id="@+id/alarma"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="@color/orange"
+        app:layout_constraintStart_toStartOf="@+id/gps"
+        app:layout_constraintTop_toBottomOf="@+id/gps"
+        app:srcCompat="@drawable/alarma" />
+
+    <ImageButton
+        android:id="@+id/gps"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+
+        android:layout_marginStart="152dp"
+        android:layout_marginTop="424dp"
+        android:backgroundTint="@color/orange"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/localizacion" />
+
+    <ImageButton
+        android:id="@+id/web"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="30dp"
+
+        android:backgroundTint="@color/orange"
+        app:layout_constraintStart_toStartOf="@+id/llamar"
+        app:layout_constraintTop_toBottomOf="@+id/llamar"
+        app:srcCompat="@drawable/buscador" />
+
+    <ImageButton
+        android:id="@+id/configuracion"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="304dp"
+        android:layout_marginTop="36dp"
+        android:backgroundTint="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/configuracion" />
+
+    <ImageButton
+        android:id="@+id/chiste"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="@color/orange"
+        app:layout_constraintStart_toStartOf="@+id/dado"
+        app:layout_constraintTop_toBottomOf="@+id/dado"
+        app:srcCompat="@drawable/oir" />
+
+    <ImageButton
+        android:id="@+id/dado"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="0dp"
+        android:backgroundTint="@color/orange"
+        app:layout_constraintStart_toEndOf="@+id/gps"
+        app:layout_constraintTop_toTopOf="@+id/gps"
+        app:srcCompat="@drawable/dado" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
